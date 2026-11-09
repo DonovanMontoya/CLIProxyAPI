@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
+	gjson "github.com/MoeForge/moego/ojson"
 	"github.com/google/uuid"
 	log "github.com/sirupsen/logrus"
-	"github.com/tidwall/gjson"
 )
 
 const (
